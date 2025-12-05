@@ -41,7 +41,7 @@ Este documento sirve como **punto de inicio** para comprender qué es NetGuard P
 
 ### 📈 Escalabilidad Empresarial
 
-* Funcionamiento estable desde 5 hasta cientos de servidores.
+* Funcionamiento estable desde 5 hasta 20 servidores.
 * Integración con AWS, Azure y Google Cloud.
 * Balanceo de carga automático.
 
@@ -50,19 +50,6 @@ Este documento sirve como **punto de inicio** para comprender qué es NetGuard P
 * Panel de control con widgets personalizables.
 * Alertas y notificaciones integradas (Slack, email, PagerDuty).
 * API REST para automatización.
-
----
-
-## 🧩 Caso de Uso Real — **Monitoreo Continuo en una Empresa de Telecomunicaciones**
-
-Una empresa de telecomunicaciones con más de **100 nodos activos** utiliza NetGuard Pro para:
-
-1. Monitorear el tráfico en tiempo real y detectar saturaciones en enlaces clave.
-2. Automatizar la priorización del tráfico de VoIP para garantizar estabilidad en llamadas.
-3. Recibir alertas instantáneas en Slack cuando se detectan comportamientos sospechosos.
-4. Generar reportes semanales para gerencia con análisis del rendimiento.
-
-Resultado: reducción del **30% de incidentes críticos** y mejora significativa de la calidad del servicio para sus clientes empresariales.
 
 ---
 
@@ -134,48 +121,6 @@ La arquitectura general de NetGuard Pro se divide en cuatro módulos:
 curl -X GET "https://localhost/api/v1/network/metrics" \
 -H "Authorization: Bearer <token>"
 ```
-
----
-
-## 👨‍💻 Cómo Contribuir al Proyecto (para Colaboradores)
-
-Agradecemos los aportes de la comunidad empresarial y técnica. Sigue estas pautas para contribuir:
-
-### 1️⃣ Estructura del Proyecto
-
-El repositorio está organizado así:
-
-```
-/src
- ├── core/              # Módulos del motor principal
- ├── api/               # Endpoints REST
- ├── ui/                # Interfaz y componentes
-/tests                  # Pruebas unitarias
-/docs                   # Documentación extendida
-```
-
-### 2️⃣ Flujo de Contribución
-
-1. Haz un fork del repositorio.
-2. Crea una nueva rama descriptiva:
-
-   ```bash
-   git checkout -b feature/mejoras-firewall
-   ```
-3. Sigue los estándares de codificación incluidos en `/docs/contribution-guidelines.md`.
-4. Ejecuta pruebas antes de enviar cambios:
-
-   ```bash
-   npm test
-   ```
-5. Envía un Pull Request con descripción detallada.
-
-### 3️⃣ Pautas de Calidad
-
-* Código limpio, comentado y modular.
-* Evitar introducir dependencias innecesarias.
-* Asegurar compatibilidad multiplataforma.
-
 ---
 
 ## 🛠️ Solución de Problemas
